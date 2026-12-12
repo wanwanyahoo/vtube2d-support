@@ -19,8 +19,8 @@ Recordings and imported backgrounds/props stay in the app's local storage until 
 录像、背景与道具保存在应用本地，删除对应文件或卸载应用可移除。存入相册的视频需在相册删除。分享仅由你选择目标后发生，接收服务适用其隐私政策。系统备份可能包含应用文件，开发者无法远程读取或删除。
 
 YouTube community and sharing / YouTube 社区与分享
-Opening the Community tab loads a public playlist from YouTube. Google may process connection information such as your IP address and activity such as videos you watch, as described in its privacy policy at https://policies.google.com/privacy. Browsing the playlist does not send your VTube2D recordings to YouTube. If you choose YouTube in the iOS share sheet, YouTube receives the video you select. Its account, visibility and deletion controls apply to uploads.
-打开「社区频道」会从 YouTube 加载公开作品集。Google 可能按其隐私政策 https://policies.google.com/privacy 处理 IP 地址等连接信息，以及观看视频等活动信息。浏览作品集时，VTube2D 的录像不会上传到 YouTube。你在 iOS 共享菜单选中 YouTube 后，YouTube 会接收你选中的视频。发布后的账号、可见范围及删除由 YouTube 管理。
+The Community tab offers links that open the public playlist or its invitation in YouTube or your browser. Google's privacy policy at https://policies.google.com/privacy applies when you open YouTube. If you choose YouTube in the iOS share sheet, YouTube receives the video you select. YouTube provides the account, visibility and deletion controls for your uploads.
+「社区频道」提供作品集与加入邀请的链接，在 YouTube 或浏览器中打开。使用 YouTube 时，适用 Google 的隐私政策 https://policies.google.com/privacy。你在 iOS 共享菜单选中 YouTube 后，YouTube 会接收你选中的视频。发布所用的账号、可见范围和删除操作由 YouTube 管理。
 
 Diagnostics and support / 诊断与支持
 The app keeps up to 800 recent diagnostic entries in process memory for troubleshooting; they reset when the app process ends. Caption diagnostics contain status and timing, not transcript text. Diagnostics are not automatically sent to us. If you email support, we use your message and reply address to respond. You can request deletion of support correspondence, subject to legal retention obligations. Do not send private images, recordings or credentials unless necessary and you choose to do so.
